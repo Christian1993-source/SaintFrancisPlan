@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 360" role="img" aria-labelledby="title desc">
+  <title id="title">Saint Francis School crest</title>
+  <desc id="desc">School crest used for the weekly lesson plan template.</desc>
+  <path
+    d="M29 26c43 18 77 11 101-9 22 18 57 27 101 8-8 117-10 226-101 308C39 251 37 143 29 26Z"
+    fill="#fff"
+    stroke="#000"
+    stroke-width="9"
+    stroke-linejoin="round"
+  />
+  <path d="M39 37c36 9 66 4 91-16v248C71 216 48 143 39 37Z" fill="#ffca08" />
+  <path d="M130 21c24 19 56 25 91 16-9 107-32 180-91 232Z" fill="#fff" />
+  <path d="M130 21v248" stroke="#000" stroke-width="4" />
+  <text x="74" y="84" font-size="31" font-family="Old English Text MT, Times New Roman, serif" font-weight="700">
+    <tspan x="74" dy="0">Saint</tspan>
+    <tspan x="64" dy="39">Francis</tspan>
+    <tspan x="70" dy="39">School</tspan>
+  </text>
+  <path d="M160 160c16-16 30-22 45-23-4 13-2 24 4 32-15-3-27 2-44 17-4-8-6-17-5-26Z" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round" />
+  <path d="M145 176l42 15-9 39-47-8z" fill="#e3322f" stroke="#000" stroke-width="4" stroke-linejoin="round" />
+  <path d="M140 213c8-2 16-1 24 5" stroke="#000" stroke-width="4" stroke-linecap="round" />
+  <path d="M112 269c12-15 21-34 19-58 6 26 14 42 28 58Z" fill="#ffca08" stroke="#000" stroke-width="4" stroke-linejoin="round" />
+  <ellipse cx="131" cy="290" rx="36" ry="13" fill="#ffca08" stroke="#000" stroke-width="4" />
+  <path d="M97 282h68" stroke="#000" stroke-width="7" stroke-linecap="round" />
+  <path d="M130 250v53" stroke="#000" stroke-width="5" stroke-linecap="round" />
+  <path d="M92 290h82" stroke="#000" stroke-width="6" stroke-linecap="round" />
+  <path d="M92 270c4-12 8-20 13-29 6 6 7 17 4 29Z" fill="#ffca08" stroke="#000" stroke-width="4" stroke-linejoin="round" />
+</svg>

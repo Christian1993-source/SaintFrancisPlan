@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weekly Lesson Plan Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="editor-panel">
+        <div class="panel-card">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Weekly Plan</p>
+              <h1>Lesson Plan Builder</h1>
+            </div>
+            <p class="panel-copy">
+              Paste the base template or load a complete Physical Education
+              example. The preview keeps the original document layout and the
+              PDF button downloads the file directly.
+            </p>
+          </div>
+
+          <div class="toolbar">
+            <button id="copy-template" type="button">Copy Template</button>
+            <button id="reset-template" type="button">Reset</button>
+            <button id="fill-example" type="button" class="primary">
+              Load Full Example
+            </button>
+            <button id="download-pdf" type="button" class="accent">
+              Download PDF
+            </button>
+          </div>
+
+          <label class="input-label" for="plan-input">Template for Copy/Paste</label>
+          <textarea id="plan-input" spellcheck="false"></textarea>
+
+          <div class="helper-box">
+            <p>
+              Use lines with <code>KEY: value</code> for short fields and
+              blocks <code>[BLOCK_NAME]</code>... <code>[/BLOCK_NAME]</code>
+              for longer cells.
+            </p>
+            <p>
+              The <code>Load Full Example</code> button fills the plan with a
+              Physical Education example for the 2026-2027 school year.
+            </p>
+            <p>
+              The <code>Reset</code> button clears the plan and restores the blank template.
+            </p>
+            <p>
+              The <code>Download PDF</code> button saves the final file with colors.
+            </p>
+          </div>
+
+          <p id="status-message" class="status-message" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="preview-panel">
+        <div class="preview-scroll">
+          <div class="page-frame">
+            <canvas
+              id="preview-page-one"
+              class="plan-canvas"
+              width="2200"
+              height="1700"
+              aria-label="Preview of the first page"
+            ></canvas>
+            <canvas
+              id="preview-page-two"
+              class="plan-canvas"
+              width="2200"
+              height="1700"
+              aria-label="Preview of the second page"
+            ></canvas>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
